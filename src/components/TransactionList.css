@@ -1,0 +1,75 @@
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 16px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+}
+
+.transaction-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.transaction-table th, .transaction-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.transaction-table th {
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05rem;
+}
+
+.cat-tag {
+  background: var(--glass-border);
+  padding: 0.25rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.amount-cell {
+  font-weight: 700;
+}
+
+.actions-cell {
+  width: 120px;
+}
+
+.row-actions, .edit-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.edit-btn, .delete-btn, .save-btn, .cancel-btn {
+  padding: 0.4rem 0.6rem;
+  font-size: 0.75rem;
+  border-radius: 8px;
+}
+
+.edit-btn { background: var(--glass); color: white; border: 1px solid var(--glass-border); }
+.delete-btn { background: rgba(239, 68, 68, 0.1); color: #ef4444; }
+.save-btn { background: #10b981; color: white; }
+.cancel-btn { background: var(--glass-border); color: white; }
+
+.transaction-table tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.transaction-table input, .transaction-table select {
+  padding: 0.25rem 0.5rem;
+  width: 100%;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+  .transaction-table th:nth-child(4), .transaction-table td:nth-child(4) {
+    display: table-cell;
+  }
+}
